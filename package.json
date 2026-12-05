@@ -1,0 +1,21 @@
+{
+  "name": "@prysky-labs/context-copy-tokens",
+  "version": "1.1.9",
+  "description": "100% local zero-dependency context token auditor, 75% smaller code-skeleton extractor, slim git diff packer, and AI ignore shield.",
+  "license": "MIT",
+  "author": {
+    "name": "PrySky Labs",
+    "url": "https://prysky.com"
+  },
+  "homepage": "https://prysky.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PrySky-Labs/context-copy-tokens.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "token-saver": "./bin/token-saver.js"
+  }
+}

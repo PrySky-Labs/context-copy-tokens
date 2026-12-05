@@ -1,0 +1,20 @@
+{
+  "name": "context-copy-tokens",
+  "description": "Claude Code Token Saver — 100% local zero-dependency context token auditor, 75% smaller code-skeleton extractor, slim git diff packer, and AI ignore shield.",
+  "version": "1.1.9",
+  "author": {
+    "name": "PrySky Labs",
+    "url": "https://prysky.com"
+  },
+  "homepage": "https://prysky.com",
+  "repository": "https://github.com/PrySky-Labs/context-copy-tokens",
+  "license": "MIT",
+  "mcpServers": {
+    "context-copy-tokens": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp/server.js"
+      ]
+    }
+  }
+}

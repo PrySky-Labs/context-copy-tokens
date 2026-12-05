@@ -1,0 +1,18 @@
+{
+  "name": "context-copy-tokens",
+  "displayName": "Antigravity Token Saver",
+  "version": "1.1.9",
+  "description": "100% local zero-dependency context token auditor, 75% smaller code-skeleton extractor, slim git diff packer, and AI ignore shield.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "PrySky Labs",
+    "url": "https://prysky.com"
+  },
+  "homepage": "https://prysky.com",
+  "repository": "https://github.com/PrySky-Labs/context-copy-tokens",
+  "suggestedPrompts": [
+    "Audit this workspace to find the heaviest token-burning files and folders",
+    "Extract a compact signature skeleton of a large file to save 75% of context tokens",
+    "Pack a slim git diff excluding lockfiles and generated bundles"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "context-copy-tokens": {
+      "command": "node",
+      "args": [
+        "mcp/server.js"
+      ]
+    }
+  }
+}

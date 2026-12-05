@@ -1,0 +1,24 @@
+{
+  "name": "context-copy-tokens",
+  "displayName": "Cursor Token Saver",
+  "description": "100% local zero-dependency context token auditor, 75% smaller code-skeleton extractor, slim git diff packer, and AI ignore shield.",
+  "version": "1.1.9",
+  "author": {
+    "name": "PrySky Labs",
+    "url": "https://prysky.com"
+  },
+  "homepage": "https://prysky.com",
+  "repository": "https://github.com/PrySky-Labs/context-copy-tokens",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "category": "Productivity",
+  "keywords": [
+    "token-saver",
+    "context-copy",
+    "code-skeleton",
+    "slim-prompt",
+    "cursorignore",
+    "mcp"
+  ],
+  "mcpServers": "./.cursor-plugin/mcp.json"
+}

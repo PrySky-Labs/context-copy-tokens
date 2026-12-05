@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "context-copy-tokens": {
+      "command": "agy-node",
+      "args": [
+        "mcp/server.js"
+      ]
+    }
+  }
+}
