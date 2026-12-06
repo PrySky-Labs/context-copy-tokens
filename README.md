@@ -6,4 +6,4 @@
 - **Workspace Token Audit (`token_saver_audit`):** Spots giant files burning your context window before an agent reads them.
 - **Code Skeleton Extractor (`token_saver_skeleton`):** Compresses large JS/TS/Python/Go/Rust files down to clean signatures (70–85% fewer tokens).
 - **Slim Git Diff (`token_saver_slim_diff`):** Strips lockfiles and minified bundles automatically.
-- **IDE Companion:** Available on [Open VSX](https://open-vsx.org/extension/PRYSKY-Studio/context-copy-tokens) & [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=PRYSKY-Studio.context-copy-tokens).
+- **Full Guides & Overview:** Step-by-step documentation at **[prysky.com](https://prysky.com)**.

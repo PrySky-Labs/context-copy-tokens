@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "prysky-labs",
-  "description": "PrySky Labs plugins for Claude Code — Claude Code Token Saver.",
+  "description": "Token Saver by PrySky Labs — 100% local context token auditor and code-skeleton compressor.",
   "owner": {
     "name": "PrySky Labs",
     "url": "https://prysky.com"
@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "context-copy-tokens",
-      "description": "Claude Code Token Saver — 100% local zero-dependency context token auditor, 75% smaller code-skeleton extractor, slim git diff packer, and AI ignore shield.",
+      "description": "Token Saver — 100% local zero-dependency context token auditor, 75% smaller code-skeleton extractor, slim git diff packer, and AI ignore shield.",
       "version": "1.1.9",
       "author": {
         "name": "PrySky Labs",
