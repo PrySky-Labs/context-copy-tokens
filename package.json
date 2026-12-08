@@ -1,6 +1,6 @@
 {
   "name": "@prysky-labs/context-copy-tokens",
-  "version": "1.1.9",
+  "version": "1.1.10",
   "description": "100% local zero-dependency context token auditor, 75% smaller code-skeleton extractor, slim git diff packer, and AI ignore shield.",
   "license": "MIT",
   "author": {
