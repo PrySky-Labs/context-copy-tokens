@@ -1,7 +1,7 @@
 {
   "name": "context-copy-tokens",
   "description": "Token Saver — 100% local zero-dependency context token auditor, 75% smaller code-skeleton extractor, slim git diff packer, and AI ignore shield.",
-  "version": "1.1.10",
+  "version": "1.1.11",
   "author": {
     "name": "PrySky Labs",
     "url": "https://prysky.com"

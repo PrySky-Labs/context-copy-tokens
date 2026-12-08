@@ -1,23 +1,23 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.PrySky-Labs/context-copy-tokens",
-  "title": "Token Saver",
-  "description": "Local context token auditor, code-skeleton compressor & slim git diff packer.",
-  "version": "1.1.10",
-  "websiteUrl": "https://prysky.com",
-  "repository": {
-    "url": "https://github.com/PrySky-Labs/context-copy-tokens",
-    "source": "github"
-  },
-  "packages": [
-    {
-      "registryType": "mcpb",
-      "identifier": "https://github.com/PrySky-Labs/context-copy-tokens/releases/download/v1.1.10/context-copy-tokens.mcpb",
-      "version": "1.1.10",
-      "fileSha256": "7fda298af98585e86427e0a5db3e35c513b493f51cc6dfc4b992228279d701d4",
-      "transport": {
-        "type": "stdio"
-      }
-    }
-  ]
+    "$schema":  "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name":  "io.github.PrySky-Labs/context-copy-tokens",
+    "title":  "Token Saver",
+    "description":  "Local context token auditor, code-skeleton compressor \u0026 slim git diff packer.",
+    "version":  "1.1.11",
+    "websiteUrl":  "https://prysky.com",
+    "repository":  {
+                       "url":  "https://github.com/PrySky-Labs/context-copy-tokens",
+                       "source":  "github"
+                   },
+    "packages":  [
+                     {
+                         "registryType":  "mcpb",
+                         "identifier":  "https://github.com/PrySky-Labs/context-copy-tokens/releases/download/v1.1.11/context-copy-tokens.mcpb",
+                         "version":  "1.1.11",
+                         "fileSha256":  "bf94db0872ca035c4c42dc9efd5e615dc728826c489858bf381850bcb900d1ae",
+                         "transport":  {
+                                           "type":  "stdio"
+                                       }
+                     }
+                 ]
 }

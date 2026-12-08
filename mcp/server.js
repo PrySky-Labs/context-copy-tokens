@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 const core = require('../lib/saver-core');
-const SERVER_INFO = { name: 'context-copy-tokens', version: '1.1.9' };
+const SERVER_INFO = { name: 'context-copy-tokens', version: '1.1.11' };
 const TOOLS = [
   {
     name: 'token_saver_audit',
