@@ -2,7 +2,7 @@
 
 ![Token Saver Demo](https://raw.githubusercontent.com/alter7/alter7/main/token-saver-demo.gif)
 
-*[Full product overview & documentation at **prysky.com**](https://prysky.com)*
+*[Full product overview & documentation at **prysky.com/extensions/token-saver/**](https://prysky.com/extensions/token-saver/)*
 
 ---
 
@@ -48,4 +48,4 @@ gemini extensions install https://github.com/PrySky-Labs/context-copy-tokens
 - **Workspace Token Audit (`token_saver_audit`):** Spots giant files burning your context window before an agent reads them.
 - **Code Skeleton Extractor (`token_saver_skeleton`):** Compresses large JS/TS/Python/Go/Rust files down to clean signatures (70–85% fewer tokens).
 - **Slim Git Diff (`token_saver_slim_diff`):** Strips lockfiles and minified bundles automatically.
-- **Full Guides & Overview:** Step-by-step documentation at **[prysky.com](https://prysky.com)**.
+- **Full Guides & Overview:** Step-by-step documentation at **[prysky.com/extensions/token-saver/](https://prysky.com/extensions/token-saver/)**.

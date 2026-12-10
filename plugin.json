@@ -8,7 +8,7 @@
     "name": "PrySky Labs",
     "url": "https://prysky.com"
   },
-  "homepage": "https://prysky.com",
+  "homepage": "https://prysky.com/extensions/token-saver/",
   "repository": "https://github.com/PrySky-Labs/context-copy-tokens",
   "suggestedPrompts": [
     "Audit this workspace to find the heaviest token-burning files and folders",
