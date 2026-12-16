@@ -1,6 +1,6 @@
 **Token Saver** — zero-dependency local context token auditor, code-skeleton extractor, and slim `git diff` packer by **[PrySky Labs](https://prysky.com)**.
 
-![Token Saver Demo](https://raw.githubusercontent.com/alter7/alter7/main/token-saver-demo.gif)
+![Token Saver Demo](https://raw.githubusercontent.com/alter7/alter7/main/context-copy-tokens-demo.gif)
 
 *[Full product overview & documentation at **prysky.com/extensions/token-saver/**](https://prysky.com/extensions/token-saver/)*
 
